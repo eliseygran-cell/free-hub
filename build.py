@@ -20,7 +20,7 @@ SOURCES = [  # (название, ссылка, сколько строк бра
 TRACE = "https://www.cloudflare.com/cdn-cgi/trace"
 PROBE = "https://www.gstatic.com/generate_204"
 SPEED = "https://speed.cloudflare.com/__down?bytes=3000000"
-MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 40, 8, 15, 3
+MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 60, 5, 20, 3; FAR = "US CA MX BR AR CL AU ZA JP KR SG HK TW VN IN ID CN IR RU".split()
 BASE_PORT = 21000
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 NUL = os.devnull
@@ -293,7 +293,7 @@ def main():
     print(f"Порт отвечает: {len(nodes)}")
     nodes = valid(xray, nodes)
     print(f"Xray принимает: {len(nodes)}. Проверяю…")
-    live = sorted(run_tests(xray, nodes), key=lambda n: -n["mbit"])
+    live = sorted(run_tests(xray, nodes), key=lambda n: (n["cc"] in FAR, -n["mbit"]))
     good, ips, per = [], set(), collections.Counter()
     for n in live:
         if n["mbit"] < MIN_MBIT or n["ip"] in ips or per[n["cc"]] >= MAX_PER_COUNTRY or len(good) >= MAX_SERVERS:
