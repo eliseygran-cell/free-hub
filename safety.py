@@ -8,7 +8,7 @@ import collections, ipaddress, os, re, urllib.request
 LISTS = ["https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset",
          "https://www.spamhaus.org/drop/drop.txt"]
 PLAIN = ["http://detectportal.firefox.com/success.txt", "http://example.com/"]
-SECURE = ["https://github.com/robots.txt", "https://www.mozilla.org/robots.txt"]
+SECURE = ["https://github.com/robots.txt", "https://www.mozilla.org/robots.txt", "https://www.instagram.com/", "https://i.instagram.com/"]
 rejected = collections.Counter()
 
 
