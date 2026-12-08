@@ -267,7 +267,7 @@ def client_cfg(name, nodes):
              {"type": "field", "port": "53", "outboundTag": "dns-out"},
              {"type": "field", "ip": ["127.0.0.0/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16",
                                       "169.254.0.0/16", "::1/128", "fc00::/7", "fe80::/10"], "outboundTag": "direct"},
-             {"type": "field", "network": "tcp,udp", **to}]}}
+             {"type": "field", "network": "udp", "port": "443", "outboundTag": "block"}, {"type": "field", "network": "tcp,udp", **to}]}}
     if auto:
         c["routing"]["balancers"] = [{"tag": "auto", "selector": ["proxy-"], "fallbackTag": "proxy-01",
                                       "strategy": {"type": "leastPing"}}]
