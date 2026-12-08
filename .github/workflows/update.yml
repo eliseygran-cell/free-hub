@@ -20,9 +20,14 @@ jobs:
           chmod +x "$RUNNER_TEMP/xray/xray"
       - name: Build
         run: python3 -u build.py "$RUNNER_TEMP/xray/xray"
+      - name: Build reserve
+        if: ${{ !cancelled() }}
+        run: python3 -u reserve.py "$RUNNER_TEMP/xray/xray"
       - name: Save
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add out
           git diff --cached --quiet || (git commit -m "update" && git push)
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/out/reserve/happ.json" || true
