@@ -6,7 +6,7 @@
 """
 import base64, collections, json, os, re, socket, subprocess, sys, tempfile, time
 import urllib.parse as up
-import urllib.request, safety
+import urllib.request, safety, city
 from concurrent.futures import ThreadPoolExecutor
 
 RAW = "https://raw.githubusercontent.com/"
@@ -15,12 +15,12 @@ SOURCES = [  # (название, ссылка, сколько строк бра
     ("Igareck", RAW + "igareck/vpn-configs-for-russia/main/BLACK_SS%2BAll_RUS.txt", 200),
     ("Igareck", RAW + "igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt", 300),
     ("Mehrtat", RAW + "mehrtat/vless-collector/main/vless.txt", 200),
-    ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/verified/configs.txt", 300),
+    ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/verified/configs.txt", 300), ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/all/configs.txt", 300),
 ]
 TRACE = "https://www.cloudflare.com/cdn-cgi/trace"
 PROBE = "https://www.gstatic.com/generate_204"
 SPEED = "https://speed.cloudflare.com/__down?bytes=3000000"
-MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 200, 10, 25, 3; MORE = float(sys.argv[2]) if len(sys.argv) > 2 else 4; FAR = "KZ US CA MX BR AR CL AU ZA JP KR SG HK TW VN IN ID CN IR RU".split()
+MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 300, 10, 25, 3; MORE = float(sys.argv[2]) if len(sys.argv) > 2 else 4; FAR = "KZ US CA MX BR AR CL AU ZA JP KR SG HK TW VN IN ID CN IR RU".split()
 BASE_PORT = 21000
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 NUL = os.devnull
@@ -30,7 +30,7 @@ COUNTRIES = dict(DE="Германия", NL="Нидерланды", FR="Фран�
     AT="Австрия", ES="Испания", IT="Италия", CZ="Чехия", RO="Румыния", BG="Болгария", MD="Молдова",
     UA="Украина", KZ="Казахстан", AM="Армения", GE="Грузия", IN="Индия", AU="Австралия", BR="Бразилия",
     AE="ОАЭ", IL="Израиль", HU="Венгрия", DK="Дания", BE="Бельгия", IE="Ирландия", RU="Россия",
-    IS="Исландия", LU="Люксембург", PT="Португалия", GR="Греция", RS="Сербия", CY="Кипр", VN="Вьетнам")
+    IS="Исландия", LU="Люксембург", PT="Португалия", GR="Греция", RS="Сербия", CY="Кипр", VN="Вьетнам", HR="Хорватия", ZA="ЮАР")
 
 
 def b64(s):
@@ -152,7 +152,7 @@ def collect():
             line = line.strip()
             if n >= limit * MORE:
                 break
-            if "://" not in line or line.startswith(("#", "//")):
+            if "://" not in line or line.startswith(("#", "//")) or ("/all/" in url and "KZ" not in line.partition("#")[2]):
                 continue
             try:
                 o = parse(line)
@@ -226,7 +226,7 @@ def check(a):
 
 def speed(n):
     r = curl(n["port"], SPEED, 15, "-o", NUL, "-w", "%{http_code} %{speed_download}").split()
-    n["mbit"] = round(float(r[1].replace(",", ".")) * 8 / 1e6, 1) if len(r) == 2 and r[0] == "200" else 0
+    n["city"] = city.find(curl, n["port"]) if n["cc"] == "KZ" else ""; n["mbit"] = round(float(r[1].replace(",", ".")) * 8 / 1e6, 1) if len(r) == 2 and r[0] == "200" else 0
     return n
 
 
@@ -293,10 +293,10 @@ def main():
     print(f"Порт отвечает: {len(nodes)}")
     nodes = valid(xray, nodes)
     print(f"Xray принимает: {len(nodes)}. Проверяю…")
-    live = sorted(run_tests(xray, nodes), key=lambda n: (n["cc"] in FAR, -n["mbit"]))
+    live = sorted(run_tests(xray, nodes), key=lambda n: (n["cc"] in FAR, n["cc"] == "KZ", n["city"] == "Алматы", -n["mbit"]))
     good, ips, per = [], set(), collections.Counter()
     for n in live:
-        if n["mbit"] < MIN_MBIT or n["ip"] in ips or per[n["cc"]] >= MAX_PER_COUNTRY or len(good) >= MAX_SERVERS:
+        if n["mbit"] < (0.5 if n["cc"] == "KZ" else MIN_MBIT) or n["ip"] in ips or per[n["cc"]] >= MAX_PER_COUNTRY or len(good) >= MAX_SERVERS:
             continue
         ips.add(n["ip"]); per[n["cc"]] += 1; good.append(n)
     print(f"Не медленнее {MIN_MBIT} Мбит/с, без повторов: {len(good)}")
@@ -304,9 +304,9 @@ def main():
         raise SystemExit("Слишком мало рабочих серверов, старая подписка не тронута")
     num = collections.Counter()
     for n in good:
-        num[n["cc"]] += 1; n["num"] = num[n["cc"]]
+        k = n["cc"] + n["city"]; num[k] += 1; n["num"] = num[k]
         flag = "".join(chr(0x1F1E6 + ord(c) - 65) for c in n["cc"])
-        n["name"] = f"{flag} {COUNTRIES.get(n['cc'], n['cc'])} {num[n['cc']]} · {n['src']}"
+        n["name"] = f"{flag} {COUNTRIES.get(n['cc'], n['cc'])}{n['city'] and ', ' + n['city']} {n['num']} · {n['src']}"
     subs = [client_cfg("⚡ Omnix VPN — Авто", ([n for n in good if n["cc"] not in FAR and n["num"] <= 2] or good)[:AUTO_POOL])] + [client_cfg(n["name"], [n]) for n in good]
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "happ.json"), "w", encoding="utf-8") as f:
