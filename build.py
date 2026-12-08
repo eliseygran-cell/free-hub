@@ -6,7 +6,7 @@
 """
 import base64, collections, json, os, re, socket, subprocess, sys, tempfile, time
 import urllib.parse as up
-import urllib.request
+import urllib.request, safety
 from concurrent.futures import ThreadPoolExecutor
 
 RAW = "https://raw.githubusercontent.com/"
@@ -20,7 +20,7 @@ SOURCES = [  # (название, ссылка, сколько строк бра
 TRACE = "https://www.cloudflare.com/cdn-cgi/trace"
 PROBE = "https://www.gstatic.com/generate_204"
 SPEED = "https://speed.cloudflare.com/__down?bytes=3000000"
-MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 60, 5, 20, 3; FAR = "US CA MX BR AR CL AU ZA JP KR SG HK TW VN IN ID CN IR RU".split()
+MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 200, 10, 25, 3; MORE = float(sys.argv[2]) if len(sys.argv) > 2 else 4; FAR = "KZ US CA MX BR AR CL AU ZA JP KR SG HK TW VN IN ID CN IR RU".split()
 BASE_PORT = 21000
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 NUL = os.devnull
@@ -82,7 +82,7 @@ def parse(link):
     if scheme == "vmess":
         v = json.loads(b64(rest))
         g = lambda k: str(v.get(k) or "")
-        if g("scy") in ("none", "zero") or g("aid") not in ("", "0"):
+        if g("tls") != "tls" or g("scy") in ("none", "zero") or g("aid") not in ("", "0"):
             return None
         q = {"type": g("net"), "security": g("tls"), "host": g("host"), "path": g("path"), "sni": g("sni"),
              "fp": g("fp"), "alpn": g("alpn"), "headerType": g("type") if g("net") in ("", "tcp") else ""}
@@ -150,7 +150,7 @@ def collect():
         n = 0
         for line in text.splitlines():
             line = line.strip()
-            if n >= limit:
+            if n >= limit * MORE:
                 break
             if "://" not in line or line.startswith(("#", "//")):
                 continue
@@ -168,7 +168,7 @@ def collect():
 
 def tcp_ok(n):
     try:
-        socket.create_connection(endpoint(n["out"]), 4).close()
+        s = socket.create_connection(endpoint(n["out"]), 4); n["sip"] = s.getpeername()[0]; s.close()
         return True
     except (OSError, UnicodeError):
         return False
@@ -215,7 +215,7 @@ def check(a):
     port = BASE_PORT + k
     t = curl(port, TRACE, 12)
     m, ip = re.search(r"^loc=(\w\w)$", t, re.M), re.search(r"^ip=(\S+)$", t, re.M)
-    if not m or not ip:
+    if not m or not ip or not safety.ok(curl, port, n["sip"], ip[1]):
         return None
     r = curl(port, PROBE, 8, "-o", NUL, "-w", "%{http_code} %{time_total}").split()
     if len(r) != 2 or r[0] != "204":
@@ -237,10 +237,10 @@ def run_tests(xray, nodes):
         time.sleep(3)
         if proc.poll() is not None:
             raise SystemExit("Xray не запустился")
-        with ThreadPoolExecutor(24) as ex:
+        with ThreadPoolExecutor(48) as ex:
             live = [n for n in ex.map(check, enumerate(nodes)) if n]
-        print(f"  открывают сайты: {len(live)}")
-        with ThreadPoolExecutor(3) as ex:
+        print(f"  прошли проверку: {len(live)}, отсеяно: {dict(safety.rejected)}")
+        with ThreadPoolExecutor(8) as ex:
             return list(ex.map(speed, live))
     finally:
         proc.kill(); proc.wait(); os.unlink(p)
@@ -304,15 +304,15 @@ def main():
         raise SystemExit("Слишком мало рабочих серверов, старая подписка не тронута")
     num = collections.Counter()
     for n in good:
-        num[n["cc"]] += 1
+        num[n["cc"]] += 1; n["num"] = num[n["cc"]]
         flag = "".join(chr(0x1F1E6 + ord(c) - 65) for c in n["cc"])
         n["name"] = f"{flag} {COUNTRIES.get(n['cc'], n['cc'])} {num[n['cc']]} · {n['src']}"
-    subs = [client_cfg("⚡ Авто — лучший сервер", good[:AUTO_POOL])] + [client_cfg(n["name"], [n]) for n in good]
+    subs = [client_cfg("⚡ Omnix VPN — Авто", ([n for n in good if n["cc"] not in FAR and n["num"] <= 2] or good)[:AUTO_POOL])] + [client_cfg(n["name"], [n]) for n in good]
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "happ.json"), "w", encoding="utf-8") as f:
         json.dump(subs, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "list.txt"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("#profile-title: Free VPN Hub\n#profile-update-interval: 3\n" + "\n".join(map(named_link, good)) + "\n")
+        f.write("#profile-title: Omnix VPN\n#profile-update-interval: 3\n" + "\n".join(map(named_link, good)) + "\n")
     for n in good:
         print(f"  {n['name']}: {n['ms']} мс, {n['mbit']} Мбит/с")
 
