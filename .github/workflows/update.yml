@@ -31,3 +31,4 @@ jobs:
           git add out
           git diff --cached --quiet || (git commit -m "update" && git push)
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/out/reserve/happ.json" || true
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/out/happ.json" || true
