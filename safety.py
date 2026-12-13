@@ -43,7 +43,7 @@ def listed(ip):
     return any(int(a) >> (32 - p) << (32 - p) in s for p, s in NETS.items())
 
 
-def ok(curl, port, server_ip, exit_ip):
+def ok(curl, port, server_ip, exit_ip, cc=""):
     if listed(server_ip) or listed(exit_ip):
         rejected["чёрный список"] += 1
         return False
@@ -52,7 +52,7 @@ def ok(curl, port, server_ip, exit_ip):
         if body != EXPECTED[u]:
             rejected["страница отличается" if body else "HTTP не открылся"] += 1
             return False
-    for u in SECURE:  # curl проверяет сертификат сам и при подмене вернёт ошибку
+    for u in [u for u in SECURE if not (cc == "RU" and "instagram" in u)]:  # в России Instagram заблокирован
         args = (port, u, 10, "-o", os.devnull, "-w", "%{http_code}")
         if not (curl(*args) or curl(*args)):
             rejected["HTTPS не прошёл"] += 1
