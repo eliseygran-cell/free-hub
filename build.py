@@ -15,9 +15,9 @@ SOURCES = [  # (название, ссылка, сколько строк бра
     ("Igareck", RAW + "igareck/vpn-configs-for-russia/main/BLACK_SS%2BAll_RUS.txt", 200),
     ("Igareck", RAW + "igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt", 300),
     ("Mehrtat", RAW + "mehrtat/vless-collector/main/vless.txt", 200),
-    ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/verified/configs.txt", 300), ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/all/configs.txt", 300),
+    ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/verified/configs.txt", 300), ("Radikal", RAW + "0xRadikal/Free-v2ray-Configs/main/all/configs.txt", 300), ("SoliSpirit", RAW + "SoliSpirit/v2ray-configs/main/Countries/Russia.txt", 100), ("SoliSpirit", RAW + "SoliSpirit/v2ray-configs/main/Countries/Kazakhstan.txt", 100), ("Igareck", RAW + "igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt", 100),
 ]
-TRACE = "https://www.cloudflare.com/cdn-cgi/trace"
+ONLY_RU_KZ = ("/all/", "WHITE-CIDR"); TRACE = "https://www.cloudflare.com/cdn-cgi/trace"
 PROBE = "https://www.gstatic.com/generate_204"
 SPEED = "https://speed.cloudflare.com/__down?bytes=3000000"
 MAX_SERVERS, MAX_PER_COUNTRY, AUTO_POOL, MIN_MBIT = 300, 10, 25, 3; MORE = float(sys.argv[2]) if len(sys.argv) > 2 else 4; FAR = "KZ US CA MX BR AR CL AU ZA JP KR SG HK TW VN IN ID CN IR RU".split()
@@ -152,7 +152,7 @@ def collect():
             line = line.strip()
             if n >= limit * MORE:
                 break
-            if "://" not in line or line.startswith(("#", "//")) or ("/all/" in url and "KZ" not in line.partition("#")[2]):
+            if "://" not in line or line.startswith(("#", "//")) or (any(x in url for x in ONLY_RU_KZ) and not re.search(r"KZ|RU|🇷🇺|🇰🇿|Russia|Kazakh|Росси|Казах", up.unquote(line.partition("#")[2]), re.I)):
                 continue
             try:
                 o = parse(line)
@@ -215,7 +215,7 @@ def check(a):
     port = BASE_PORT + k
     t = curl(port, TRACE, 12)
     m, ip = re.search(r"^loc=(\w\w)$", t, re.M), re.search(r"^ip=(\S+)$", t, re.M)
-    if not m or not ip or not safety.ok(curl, port, n["sip"], ip[1]):
+    if not m or not ip or not safety.ok(curl, port, n["sip"], ip[1], m[1]):
         return None
     r = curl(port, PROBE, 8, "-o", NUL, "-w", "%{http_code} %{time_total}").split()
     if len(r) != 2 or r[0] != "204":
@@ -293,7 +293,7 @@ def main():
     print(f"Порт отвечает: {len(nodes)}")
     nodes = valid(xray, nodes)
     print(f"Xray принимает: {len(nodes)}. Проверяю…")
-    live = sorted(run_tests(xray, nodes), key=lambda n: (n["cc"] in FAR, n["cc"] == "KZ", n["city"] == "Алматы", -n["mbit"]))
+    live = sorted(run_tests(xray, nodes), key=lambda n: (n["cc"] in FAR, n["cc"] in ("RU", "KZ"), n["cc"] == "KZ", n["city"] == "Алматы", -n["mbit"]))
     good, ips, per = [], set(), collections.Counter()
     for n in live:
         if n["mbit"] < (0.5 if n["cc"] == "KZ" else MIN_MBIT) or n["ip"] in ips or per[n["cc"]] >= MAX_PER_COUNTRY or len(good) >= MAX_SERVERS:
