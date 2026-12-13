@@ -30,7 +30,7 @@ COUNTRIES = dict(DE="Германия", NL="Нидерланды", FR="Фран�
     AT="Австрия", ES="Испания", IT="Италия", CZ="Чехия", RO="Румыния", BG="Болгария", MD="Молдова",
     UA="Украина", KZ="Казахстан", AM="Армения", GE="Грузия", IN="Индия", AU="Австралия", BR="Бразилия",
     AE="ОАЭ", IL="Израиль", HU="Венгрия", DK="Дания", BE="Бельгия", IE="Ирландия", RU="Россия",
-    IS="Исландия", LU="Люксембург", PT="Португалия", GR="Греция", RS="Сербия", CY="Кипр", VN="Вьетнам", HR="Хорватия", ZA="ЮАР")
+    IS="Исландия", LU="Люксембург", PT="Португалия", GR="Греция", RS="Сербия", CY="Кипр", VN="Вьетнам", HR="Хорватия", ZA="ЮАР", AL="Албания")
 
 
 def b64(s):
@@ -296,7 +296,7 @@ def main():
     live = sorted(run_tests(xray, nodes), key=lambda n: (n["cc"] in FAR, n["cc"] in ("RU", "KZ"), n["cc"] == "KZ", n["city"] == "Алматы", -n["mbit"]))
     good, ips, per = [], set(), collections.Counter()
     for n in live:
-        if n["mbit"] < (0.5 if n["cc"] == "KZ" else MIN_MBIT) or n["ip"] in ips or per[n["cc"]] >= MAX_PER_COUNTRY or len(good) >= MAX_SERVERS:
+        if n["mbit"] < (0.5 if n["cc"] in ("KZ", "RU") else MIN_MBIT) or n["ip"] in ips or per[n["cc"]] >= MAX_PER_COUNTRY or len(good) >= MAX_SERVERS:
             continue
         ips.add(n["ip"]); per[n["cc"]] += 1; good.append(n)
     print(f"Не медленнее {MIN_MBIT} Мбит/с, без повторов: {len(good)}")
