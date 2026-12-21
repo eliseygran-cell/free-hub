@@ -53,11 +53,11 @@
     "settings": {
      "vnext": [
       {
-       "address": "31.77.144.255",
-       "port": 8444,
+       "address": "72.57.78.170",
+       "port": 443,
        "users": [
         {
-         "id": "95580a09-cce7-4b62-af74-a514083ba9e4",
+         "id": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
          "encryption": "none"
         }
        ]
@@ -68,33 +68,46 @@
      "network": "xhttp",
      "security": "reality",
      "xhttpSettings": {
-      "path": "/xh",
-      "mode": "stream-one"
+      "path": "/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js",
+      "mode": "auto"
      },
      "realitySettings": {
-      "serverName": "www.amd.com",
+      "serverName": "www.samsung.com",
       "fingerprint": "chrome",
-      "publicKey": "jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ",
-      "shortId": "635a76c25a4b1820",
+      "publicKey": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+      "shortId": "fced7dc1d1f38b1e",
       "spiderX": ""
      }
     },
     "tag": "proxy-01"
    },
    {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-     "servers": [
+     "vnext": [
       {
-       "address": "20.238.68.98",
+       "address": "187.55.160.9",
        "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "JAtY5Wbs6LywMFwH"
+       "users": [
+        {
+         "id": "25b55b5a-e100-4b46-a77d-7ce4af6fb721",
+         "encryption": "none"
+        }
+       ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp"
+     "network": "grpc",
+     "security": "tls",
+     "grpcSettings": {
+      "serviceName": "lqf494l6wg00q71y",
+      "multiMode": false
+     },
+     "tlsSettings": {
+      "serverName": "alder-fen.cdn.cachefleet.com",
+      "fingerprint": "qq"
+     }
     },
     "tag": "proxy-02"
    },
@@ -103,10 +116,10 @@
     "settings": {
      "servers": [
       {
-       "address": "108.181.122.170",
+       "address": "54.217.10.48",
        "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "CJmTCCx7Ltud"
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "TNrMvpou++O+oMdpVRYKu0HP0RNXf/5CMhujB1EBNi4="
       }
      ]
     },
@@ -120,10 +133,10 @@
     "settings": {
      "servers": [
       {
-       "address": "82.38.31.179",
-       "port": 8080,
-       "method": "chacha20-ietf-poly1305",
-       "password": "k1dBOmOB4oqi7Ump37a1bQ"
+       "address": "3.248.213.57",
+       "port": 443,
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "i+Rqtrc13dE2Zj1pVKhubr5DOCdQmwrf+0lckDsKeWU="
       }
      ]
     },
@@ -131,23 +144,6 @@
      "network": "tcp"
     },
     "tag": "proxy-04"
-   },
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "67.159.56.5",
-       "port": 8388,
-       "method": "chacha20-ietf-poly1305",
-       "password": "~4HT,}bC@heiRai"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-05"
    },
    {
     "protocol": "shadowsocks",
@@ -164,45 +160,24 @@
     "streamSettings": {
      "network": "tcp"
     },
-    "tag": "proxy-06"
-   },
-   {
-    "protocol": "trojan",
-    "settings": {
-     "servers": [
-      {
-       "address": "217.217.222.230",
-       "port": 20003,
-       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "tls",
-     "tlsSettings": {
-      "serverName": "hk.catxstar.com",
-      "fingerprint": "chrome"
-     }
-    },
-    "tag": "proxy-07"
+    "tag": "proxy-05"
    },
    {
     "protocol": "shadowsocks",
     "settings": {
      "servers": [
       {
-       "address": "57.129.113.16",
-       "port": 8388,
+       "address": "66.163.117.245",
+       "port": 443,
        "method": "chacha20-ietf-poly1305",
-       "password": "NcAXc0UZI6yQJE1p8QmOv8"
+       "password": "n87cM0Lv7Y3T"
       }
      ]
     },
     "streamSettings": {
      "network": "tcp"
     },
-    "tag": "proxy-08"
+    "tag": "proxy-06"
    },
    {
     "protocol": "vless",
@@ -232,7 +207,88 @@
       "spiderX": ""
      }
     },
+    "tag": "proxy-07"
+   },
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "91.92.155.128",
+       "port": 443,
+       "users": [
+        {
+         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "cdn.external.exit69.eclipsecore.is",
+      "fingerprint": "ios",
+      "publicKey": "yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8",
+      "shortId": "dbbdce4571ac9856",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-08"
+   },
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "108.181.121.170",
+       "port": 443,
+       "method": "chacha20-ietf-poly1305",
+       "password": "qItG8SueYQcP"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
     "tag": "proxy-09"
+   },
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "67.159.56.5",
+       "port": 8388,
+       "method": "chacha20-ietf-poly1305",
+       "password": "~4HT,}bC@heiRai"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-10"
+   },
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "130.49.189.158",
+       "port": 43558,
+       "method": "chacha20-ietf-poly1305",
+       "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-11"
    },
    {
     "protocol": "vless",
@@ -262,7 +318,24 @@
       "spiderX": ""
      }
     },
-    "tag": "proxy-10"
+    "tag": "proxy-12"
+   },
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "208.69.78.133",
+       "port": 443,
+       "method": "chacha20-ietf-poly1305",
+       "password": "ncIkubmoDGslAA"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-13"
    },
    {
     "protocol": "vless",
@@ -292,18 +365,18 @@
       "spiderX": ""
      }
     },
-    "tag": "proxy-11"
+    "tag": "proxy-14"
    },
    {
     "protocol": "vless",
     "settings": {
      "vnext": [
       {
-       "address": "91.92.155.128",
+       "address": "153.80.241.249",
        "port": 443,
        "users": [
         {
-         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+         "id": "20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5",
          "encryption": "none",
          "flow": "xtls-rprx-vision"
         }
@@ -315,31 +388,44 @@
      "network": "tcp",
      "security": "reality",
      "realitySettings": {
-      "serverName": "cdn.external.exit69.eclipsecore.is",
+      "serverName": "fi.kps-l1.com",
       "fingerprint": "chrome",
-      "publicKey": "yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8",
-      "shortId": "dbbdce4571ac9856",
+      "publicKey": "R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY",
+      "shortId": "abcd1234",
       "spiderX": ""
      }
     },
-    "tag": "proxy-12"
+    "tag": "proxy-15"
    },
    {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-     "servers": [
+     "vnext": [
       {
-       "address": "208.69.78.133",
+       "address": "72.56.53.26",
        "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "ncIkubmoDGslAA"
+       "users": [
+        {
+         "id": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp"
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "status74.killershop.shop",
+      "fingerprint": "chrome",
+      "publicKey": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
+      "shortId": "1b2a3f",
+      "spiderX": ""
+     }
     },
-    "tag": "proxy-13"
+    "tag": "proxy-16"
    },
    {
     "protocol": "shadowsocks",
@@ -356,58 +442,24 @@
     "streamSettings": {
      "network": "tcp"
     },
-    "tag": "proxy-14"
-   },
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "108.181.121.170",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "qItG8SueYQcP"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-15"
-   },
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "130.49.189.158",
-       "port": 43558,
-       "method": "chacha20-ietf-poly1305",
-       "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-16"
-   },
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "66.163.117.245",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "n87cM0Lv7Y3T"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
     "tag": "proxy-17"
+   },
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "213.176.92.148",
+       "port": 40647,
+       "method": "aes-256-gcm",
+       "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-18"
    },
    {
     "protocol": "shadowsocks",
@@ -424,7 +476,7 @@
     "streamSettings": {
      "network": "tcp"
     },
-    "tag": "proxy-18"
+    "tag": "proxy-19"
    },
    {
     "tag": "direct",
@@ -520,7 +572,7 @@
   }
  },
  {
-  "remarks": "🇫🇮 Финляндия 1 · Matin",
+  "remarks": "🇳🇱 Нидерланды 1 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -573,11 +625,11 @@
     "settings": {
      "vnext": [
       {
-       "address": "31.77.144.255",
-       "port": 8444,
+       "address": "72.57.78.170",
+       "port": 443,
        "users": [
         {
-         "id": "95580a09-cce7-4b62-af74-a514083ba9e4",
+         "id": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
          "encryption": "none"
         }
        ]
@@ -588,14 +640,14 @@
      "network": "xhttp",
      "security": "reality",
      "xhttpSettings": {
-      "path": "/xh",
-      "mode": "stream-one"
+      "path": "/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js",
+      "mode": "auto"
      },
      "realitySettings": {
-      "serverName": "www.amd.com",
+      "serverName": "www.samsung.com",
       "fingerprint": "chrome",
-      "publicKey": "jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ",
-      "shortId": "635a76c25a4b1820",
+      "publicKey": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+      "shortId": "fced7dc1d1f38b1e",
       "spiderX": ""
      }
     },
@@ -675,7 +727,7 @@
   }
  },
  {
-  "remarks": "🇮🇪 Ирландия 1 · Barry",
+  "remarks": "🇳🇱 Нидерланды 2 · NoMoreWalls",
   "log": {
    "loglevel": "warning"
   },
@@ -724,19 +776,32 @@
   ],
   "outbounds": [
    {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-     "servers": [
+     "vnext": [
       {
-       "address": "20.238.68.98",
+       "address": "187.55.160.9",
        "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "JAtY5Wbs6LywMFwH"
+       "users": [
+        {
+         "id": "25b55b5a-e100-4b46-a77d-7ce4af6fb721",
+         "encryption": "none"
+        }
+       ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp"
+     "network": "grpc",
+     "security": "tls",
+     "grpcSettings": {
+      "serviceName": "lqf494l6wg00q71y",
+      "multiMode": false
+     },
+     "tlsSettings": {
+      "serverName": "alder-fen.cdn.cachefleet.com",
+      "fingerprint": "qq"
+     }
     },
     "tag": "proxy-01"
    },
@@ -814,7 +879,7 @@
   }
  },
  {
-  "remarks": "🇳🇱 Нидерланды 1 · F0rc3Run",
+  "remarks": "🇳🇱 Нидерланды 3 · Aggregator",
   "log": {
    "loglevel": "warning"
   },
@@ -953,7 +1018,7 @@
   }
  },
  {
-  "remarks": "🇳🇱 Нидерланды 2 · F0rc3Run",
+  "remarks": "🇩🇪 Германия 1 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -1006,10 +1071,10 @@
     "settings": {
      "servers": [
       {
-       "address": "82.38.31.179",
-       "port": 8080,
-       "method": "chacha20-ietf-poly1305",
-       "password": "k1dBOmOB4oqi7Ump37a1bQ"
+       "address": "54.217.10.48",
+       "port": 443,
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "TNrMvpou++O+oMdpVRYKu0HP0RNXf/5CMhujB1EBNi4="
       }
      ]
     },
@@ -1092,7 +1157,7 @@
   }
  },
  {
-  "remarks": "🇳🇱 Нидерланды 3 · F0rc3Run",
+  "remarks": "🇩🇪 Германия 2 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -1145,10 +1210,10 @@
     "settings": {
      "servers": [
       {
-       "address": "82.38.31.79",
-       "port": 8080,
-       "method": "chacha20-ietf-poly1305",
-       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+       "address": "3.248.213.57",
+       "port": 443,
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "i+Rqtrc13dE2Zj1pVKhubr5DOCdQmwrf+0lckDsKeWU="
       }
      ]
     },
@@ -1231,7 +1296,7 @@
   }
  },
  {
-  "remarks": "🇬🇧 Великобритания 1 · F0rc3Run",
+  "remarks": "🇩🇪 Германия 3 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -1284,10 +1349,10 @@
     "settings": {
      "servers": [
       {
-       "address": "67.159.56.5",
-       "port": 8388,
-       "method": "chacha20-ietf-poly1305",
-       "password": "~4HT,}bC@heiRai"
+       "address": "52.50.10.40",
+       "port": 443,
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "i7/u16yN+pketXIC8pnutCkMp7KT/ZNhXv3njQUu9xM="
       }
      ]
     },
@@ -1370,7 +1435,7 @@
   }
  },
  {
-  "remarks": "🇳🇱 Нидерланды 4 · F0rc3Run",
+  "remarks": "🇩🇪 Германия 4 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -1423,7 +1488,146 @@
     "settings": {
      "servers": [
       {
-       "address": "82.38.31.194",
+       "address": "13.38.82.101",
+       "port": 443,
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇳🇱 Нидерланды 4 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "82.38.31.215",
        "port": 8080,
        "method": "chacha20-ietf-poly1305",
        "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -1701,437 +1905,7 @@
     "settings": {
      "servers": [
       {
-       "address": "82.38.31.61",
-       "port": 8080,
-       "method": "chacha20-ietf-poly1305",
-       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇳🇱 Нидерланды 7 · Matin",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "vless",
-    "settings": {
-     "vnext": [
-      {
-       "address": "51.158.206.26",
-       "port": 23576,
-       "users": [
-        {
-         "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-         "encryption": "none",
-         "flow": "xtls-rprx-vision"
-        }
-       ]
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "fuck.rkn",
-      "fingerprint": "chrome",
-      "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-      "shortId": "01",
-      "spiderX": ""
-     }
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇳🇱 Нидерланды 8 · Aggregator",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "82.38.31.210",
-       "port": 8080,
-       "method": "chacha20-ietf-poly1305",
-       "password": "k1dBOmOB4oqi7Ump37a1bQ"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇳🇱 Нидерланды 9 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "82.38.31.157",
+       "address": "82.38.31.66",
        "port": 8080,
        "method": "chacha20-ietf-poly1305",
        "password": "oZIoA69Q8yhcQV8ka3Pa3A"
@@ -2356,7 +2130,7 @@
   }
  },
  {
-  "remarks": "🇳🇱 Нидерланды 10 · NoMoreWalls",
+  "remarks": "🇳🇱 Нидерланды 7 · Aggregator",
   "log": {
    "loglevel": "warning"
   },
@@ -2409,7 +2183,7 @@
     "settings": {
      "servers": [
       {
-       "address": "193.29.139.198",
+       "address": "82.38.31.212",
        "port": 8080,
        "method": "chacha20-ietf-poly1305",
        "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -2495,150 +2269,7 @@
   }
  },
  {
-  "remarks": "🇩🇪 Германия 1 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "trojan",
-    "settings": {
-     "servers": [
-      {
-       "address": "217.217.222.230",
-       "port": 20003,
-       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "tls",
-     "tlsSettings": {
-      "serverName": "hk.catxstar.com",
-      "fingerprint": "chrome"
-     }
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇩🇪 Германия 2 · F0rc3Run",
+  "remarks": "🇳🇱 Нидерланды 8 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -2691,10 +2322,10 @@
     "settings": {
      "servers": [
       {
-       "address": "57.129.113.16",
-       "port": 8388,
+       "address": "82.38.31.218",
+       "port": 8080,
        "method": "chacha20-ietf-poly1305",
-       "password": "NcAXc0UZI6yQJE1p8QmOv8"
+       "password": "k1dBOmOB4oqi7Ump37a1bQ"
       }
      ]
     },
@@ -2777,7 +2408,7 @@
   }
  },
  {
-  "remarks": "🇩🇪 Германия 3 · F0rc3Run",
+  "remarks": "🇳🇱 Нидерланды 9 · Aggregator",
   "log": {
    "loglevel": "warning"
   },
@@ -2830,10 +2461,592 @@
     "settings": {
      "servers": [
       {
-       "address": "13.36.244.67",
+       "address": "82.38.31.184",
+       "port": 8080,
+       "method": "chacha20-ietf-poly1305",
+       "password": "k1dBOmOB4oqi7Ump37a1bQ"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇳🇱 Нидерланды 10 · Matin",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "51.158.206.34",
+       "port": 23576,
+       "users": [
+        {
+         "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "fuck.rkn",
+      "fingerprint": "chrome",
+      "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+      "shortId": "01",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇩🇪 Германия 5 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "92.6.221.155",
+       "port": 26261,
+       "users": [
+        {
+         "id": "0a66dfee-7f0c-4a19-b2de-ba632facc32e",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "www.cloudflare.com",
+      "fingerprint": "chrome",
+      "publicKey": "w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg",
+      "shortId": "",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇬🇧 Великобритания 1 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "66.163.117.245",
        "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+       "method": "chacha20-ietf-poly1305",
+       "password": "n87cM0Lv7Y3T"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇩🇪 Германия 6 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "57.129.113.16",
+       "port": 8388,
+       "method": "chacha20-ietf-poly1305",
+       "password": "NcAXc0UZI6yQJE1p8QmOv8"
       }
      ]
     },
@@ -3068,7 +3281,454 @@
   }
  },
  {
-  "remarks": "🇩🇪 Германия 4 · Barry",
+  "remarks": "🇨🇭 Швейцария 1 · Matin",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "91.92.155.128",
+       "port": 443,
+       "users": [
+        {
+         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "cdn.external.exit69.eclipsecore.is",
+      "fingerprint": "ios",
+      "publicKey": "yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8",
+      "shortId": "dbbdce4571ac9856",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇩🇪 Германия 7 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "91.98.98.152",
+       "port": 443,
+       "users": [
+        {
+         "id": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "www.asus.com",
+      "fingerprint": "chrome",
+      "publicKey": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+      "shortId": "158e0d07275f5969",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇩🇪 Германия 8 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "trojan",
+    "settings": {
+     "servers": [
+      {
+       "address": "217.217.222.230",
+       "port": 20003,
+       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "hk.catxstar.com",
+      "fingerprint": "chrome"
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇪🇸 Испания 1 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -3121,10 +3781,10 @@
     "settings": {
      "servers": [
       {
-       "address": "54.247.42.13",
+       "address": "108.181.121.170",
        "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "7HstuAK3+nvYIrIEPhfqX4XZ/dZg1+jpegsA44CYfMI="
+       "method": "chacha20-ietf-poly1305",
+       "password": "qItG8SueYQcP"
       }
      ]
     },
@@ -3207,7 +3867,7 @@
   }
  },
  {
-  "remarks": "🇩🇪 Германия 5 · Barry",
+  "remarks": "🇬🇧 Великобритания 2 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -3260,10 +3920,149 @@
     "settings": {
      "servers": [
       {
-       "address": "108.130.61.246",
-       "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "L3TP9sqGUiaUoFGdNk0SyRRFufkwQyNRGk+1qud7DPY="
+       "address": "67.159.56.5",
+       "port": 8388,
+       "method": "chacha20-ietf-poly1305",
+       "password": "~4HT,}bC@heiRai"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇦🇱 Албания 1 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "130.49.189.158",
+       "port": 43558,
+       "method": "chacha20-ietf-poly1305",
+       "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
       }
      ]
     },
@@ -3498,7 +4297,7 @@
   }
  },
  {
-  "remarks": "🇭🇷 Хорватия 1 · Barry",
+  "remarks": "🇩🇪 Германия 9 · Matin",
   "log": {
    "loglevel": "warning"
   },
@@ -3551,179 +4350,30 @@
     "settings": {
      "vnext": [
       {
-       "address": "151.145.192.109",
+       "address": "45.145.56.45",
        "port": 443,
        "users": [
         {
-         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-         "encryption": "none",
-         "flow": "xtls-rprx-vision"
+         "id": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+         "encryption": "none"
         }
        ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "cdn.external.exit70.eclipsecore.is",
-      "fingerprint": "chrome",
-      "publicKey": "W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo",
-      "shortId": "d8f87a4176290377",
-      "spiderX": ""
-     }
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇨🇭 Швейцария 1 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "vless",
-    "settings": {
-     "vnext": [
-      {
-       "address": "91.92.155.128",
-       "port": 443,
-       "users": [
-        {
-         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-         "encryption": "none",
-         "flow": "xtls-rprx-vision"
-        }
-       ]
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "cdn.external.exit69.eclipsecore.is",
-      "fingerprint": "chrome",
-      "publicKey": "yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8",
-      "shortId": "dbbdce4571ac9856",
-      "spiderX": ""
+     "network": "grpc",
+     "security": "tls",
+     "grpcSettings": {
+      "serviceName": "",
+      "multiMode": false
+     },
+     "tlsSettings": {
+      "serverName": "45.145.56.78",
+      "fingerprint": "edge",
+      "alpn": [
+       "http/1.1"
+      ]
      }
     },
     "tag": "proxy-01"
@@ -3941,7 +4591,463 @@
   }
  },
  {
-  "remarks": "🇪🇸 Испания 1 · F0rc3Run",
+  "remarks": "🇭🇷 Хорватия 1 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "151.145.192.109",
+       "port": 443,
+       "users": [
+        {
+         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "cdn.external.exit70.eclipsecore.is",
+      "fingerprint": "chrome",
+      "publicKey": "W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo",
+      "shortId": "d8f87a4176290377",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇫🇮 Финляндия 1 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "153.80.241.249",
+       "port": 443,
+       "users": [
+        {
+         "id": "20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "fi.kps-l1.com",
+      "fingerprint": "chrome",
+      "publicKey": "R6dPLGB9VuzuqJWPfV8ktyDTOwHS2b2IDFlZvoNm4yY",
+      "shortId": "abcd1234",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇱🇻 Латвия 1 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "72.56.53.26",
+       "port": 443,
+       "users": [
+        {
+         "id": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "status74.killershop.shop",
+      "fingerprint": "chrome",
+      "publicKey": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
+      "shortId": "1b2a3f",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇪🇸 Испания 2 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -4080,701 +5186,6 @@
   }
  },
  {
-  "remarks": "🇪🇸 Испания 2 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "108.181.121.170",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "qItG8SueYQcP"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇩🇪 Германия 6 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "34.244.216.184",
-       "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "/a6Ny8zxe+CtwhgBEoK7dSgmLP2+cHaJWflR/lo/Lgs="
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇩🇪 Германия 7 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "94.130.148.115",
-       "port": 1202,
-       "method": "chacha20-ietf-poly1305",
-       "password": "xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇩🇪 Германия 8 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "15.237.183.254",
-       "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇩🇪 Германия 9 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "18.195.49.174",
-       "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
   "remarks": "🇩🇪 Германия 10 · Barry",
   "log": {
    "loglevel": "warning"
@@ -4824,166 +5235,14 @@
   ],
   "outbounds": [
    {
-    "protocol": "vless",
-    "settings": {
-     "vnext": [
-      {
-       "address": "zibanabz.jonsonvip.ir",
-       "port": 8080,
-       "users": [
-        {
-         "id": "09f985f1-ce18-4aca-b524-9ec55f089e04",
-         "encryption": "none",
-         "flow": "xtls-rprx-vision"
-        }
-       ]
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "ssh.webdade.com",
-      "fingerprint": "chrome",
-      "publicKey": "aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY",
-      "shortId": "ed516450fce897dd",
-      "spiderX": ""
-     }
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇦🇱 Албания 1 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
     "protocol": "shadowsocks",
     "settings": {
      "servers": [
       {
-       "address": "130.49.189.158",
-       "port": 43558,
-       "method": "chacha20-ietf-poly1305",
-       "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+       "address": "63.33.189.80",
+       "port": 443,
+       "method": "2022-blake3-chacha20-poly1305",
+       "password": "kK4iTBF9SUDtvcm0HEneotBqAfF38wj6QR1Jdoj+4y8="
       }
      ]
     },
@@ -5066,7 +5325,7 @@
   }
  },
  {
-  "remarks": "🇬🇧 Великобритания 2 · F0rc3Run",
+  "remarks": "🇫🇮 Финляндия 2 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -5119,166 +5378,15 @@
     "settings": {
      "servers": [
       {
-       "address": "66.163.117.245",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "n87cM0Lv7Y3T"
+       "address": "213.176.92.148",
+       "port": 40647,
+       "method": "aes-256-gcm",
+       "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
       }
      ]
     },
     "streamSettings": {
      "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇨🇭 Швейцария 3 · Matin",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "vless",
-    "settings": {
-     "vnext": [
-      {
-       "address": "153.56.229.45",
-       "port": 443,
-       "users": [
-        {
-         "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-         "encryption": "none"
-        }
-       ]
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "db66aft.ch1.h1clayd.click",
-      "fingerprint": "chrome",
-      "publicKey": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
-      "shortId": "8e80a263986b5eac",
-      "spiderX": ""
-     }
     },
     "tag": "proxy-01"
    },
@@ -5495,6 +5603,309 @@
   }
  },
  {
+  "remarks": "🇫🇷 Франция 3 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "77.92.157.140",
+       "port": 443,
+       "users": [
+        {
+         "id": "07d78cd3-611b-45d9-a6fe-f167f4376940",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "wwwqa.microsoft.com",
+      "fingerprint": "chrome",
+      "publicKey": "0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck",
+      "shortId": "69b5e8164bb0a4",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇫🇷 Франция 4 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "46.8.224.142",
+       "port": 2087,
+       "users": [
+        {
+         "id": "1e842b6b-fb14-41a1-8e77-d14a52b5eaf1",
+         "encryption": "none"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "httpupgrade",
+     "security": "tls",
+     "httpupgradeSettings": {
+      "path": "/"
+     },
+     "tlsSettings": {
+      "serverName": "a32cb7c4be5e1dd1.vlessvx.ir",
+      "fingerprint": "chrome"
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
   "remarks": "🇺🇸 США 1 · Barry",
   "log": {
    "loglevel": "warning"
@@ -5544,19 +5955,32 @@
   ],
   "outbounds": [
    {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-     "servers": [
+     "vnext": [
       {
-       "address": "67.220.73.247",
+       "address": "38.145.220.193",
        "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "DGjtV63aPW3E"
+       "users": [
+        {
+         "id": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp"
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "www.cloudflare.com",
+      "fingerprint": "chrome",
+      "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+      "shortId": "446efed1ff571486",
+      "spiderX": ""
+     }
     },
     "tag": "proxy-01"
    },
@@ -5777,285 +6201,7 @@
   }
  },
  {
-  "remarks": "🇨🇦 Канада 1 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "134.195.198.163",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "PmCqK98WqhSC"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇺🇸 США 3 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "108.181.9.202",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "G5p6ww4o67HB"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇺🇸 США 4 · Matin",
+  "remarks": "🇺🇸 США 3 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -6108,11 +6254,11 @@
     "settings": {
      "vnext": [
       {
-       "address": "82.148.230.250",
+       "address": "195.211.98.43",
        "port": 443,
        "users": [
         {
-         "id": "bc912911-ebd1-4df7-85aa-8173ff03637c",
+         "id": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
          "encryption": "none",
          "flow": "xtls-rprx-vision"
         }
@@ -6124,10 +6270,10 @@
      "network": "tcp",
      "security": "reality",
      "realitySettings": {
-      "serverName": "www.apple.com",
+      "serverName": "www.cloudflare.com",
       "fingerprint": "chrome",
-      "publicKey": "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg",
-      "shortId": "34d522eb873ccc55",
+      "publicKey": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
+      "shortId": "9c56fddf237e8eaf",
       "spiderX": ""
      }
     },
@@ -6207,7 +6353,7 @@
   }
  },
  {
-  "remarks": "🇨🇦 Канада 2 · F0rc3Run",
+  "remarks": "🇺🇸 США 4 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -6260,10 +6406,10 @@
     "settings": {
      "servers": [
       {
-       "address": "51.222.12.127",
-       "port": 445,
-       "method": "aes-256-gcm",
-       "password": "zDNVedRFPQexG9v"
+       "address": "67.220.73.247",
+       "port": 443,
+       "method": "chacha20-ietf-poly1305",
+       "password": "DGjtV63aPW3E"
       }
      ]
     },
@@ -6346,7 +6492,285 @@
   }
  },
  {
-  "remarks": "🇺🇸 США 5 · Barry",
+  "remarks": "🇺🇸 США 5 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "135.148.42.13",
+       "port": 8388,
+       "method": "aes-256-gcm",
+       "password": "itzvpn@321"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇺🇸 США 6 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "40.160.86.43",
+       "port": 8388,
+       "method": "aes-256-gcm",
+       "password": "itzvpn@321"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇺🇸 США 7 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -6498,7 +6922,7 @@
   }
  },
  {
-  "remarks": "🇺🇸 США 6 · Aggregator",
+  "remarks": "🇨🇦 Канада 1 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -6551,10 +6975,10 @@
     "settings": {
      "servers": [
       {
-       "address": "173.244.56.9",
+       "address": "134.195.198.163",
        "port": 443,
-       "method": "aes-128-gcm",
-       "password": "shadowsocks"
+       "method": "chacha20-ietf-poly1305",
+       "password": "PmCqK98WqhSC"
       }
      ]
     },
@@ -6637,7 +7061,146 @@
   }
  },
  {
-  "remarks": "🇺🇸 США 7 · Barry",
+  "remarks": "🇺🇸 США 8 · Barry",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "138.197.89.234",
+       "port": 28960,
+       "method": "chacha20-ietf-poly1305",
+       "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇺🇸 США 9 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -6690,11 +7253,11 @@
     "settings": {
      "vnext": [
       {
-       "address": "38.145.220.193",
+       "address": "185.95.231.156",
        "port": 443,
        "users": [
         {
-         "id": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+         "id": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
          "encryption": "none",
          "flow": "xtls-rprx-vision"
         }
@@ -6706,10 +7269,10 @@
      "network": "tcp",
      "security": "reality",
      "realitySettings": {
-      "serverName": "www.cloudflare.com",
+      "serverName": "www.apple.com",
       "fingerprint": "chrome",
-      "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
-      "shortId": "446efed1ff571486",
+      "publicKey": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
+      "shortId": "a3a578ab",
       "spiderX": ""
      }
     },
@@ -6789,7 +7352,7 @@
   }
  },
  {
-  "remarks": "🇺🇸 США 8 · Aggregator",
+  "remarks": "🇺🇸 США 10 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -6842,10 +7405,288 @@
     "settings": {
      "servers": [
       {
-       "address": "173.244.56.6",
-       "port": 443,
-       "method": "aes-128-gcm",
-       "password": "shadowsocks"
+       "address": "200.102.179.179",
+       "port": 8388,
+       "method": "aes-256-gcm",
+       "password": "itzvpn@321"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇨🇦 Канада 2 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "192.99.151.230",
+       "port": 8388,
+       "method": "aes-256-gcm",
+       "password": "itzvpn@321"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇨🇦 Канада 3 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "51.222.12.127",
+       "port": 445,
+       "method": "aes-256-gcm",
+       "password": "zDNVedRFPQexG9v"
       }
      ]
     },
@@ -6977,1123 +7818,11 @@
   ],
   "outbounds": [
    {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "8.216.9.190",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 2 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "8.216.1.127",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 3 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "47.91.18.202",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 4 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "8.209.198.176",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 5 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "8.216.7.48",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 6 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "47.74.24.29",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 7 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "8.216.6.19",
-       "port": 5555,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 8 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "8.216.7.10",
-       "port": 6666,
-       "method": "aes-256-gcm",
-       "password": "123456"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 9 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
     "protocol": "trojan",
     "settings": {
      "servers": [
       {
-       "address": "logical-kodiak.otter826.click",
+       "address": "94.177.131.173",
        "port": 443,
        "password": "UX82473651"
       }
@@ -8465,7 +8194,285 @@
   }
  },
  {
+  "remarks": "🇯🇵 Япония 2 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "84.247.155.196",
+       "port": 443,
+       "method": "aes-256-gcm",
+       "password": "3eOFeNssde7PYYMv"
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
   "remarks": "🇸🇬 Сингапур 1 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "shadowsocks",
+    "settings": {
+     "servers": [
+      {
+       "address": "129.150.59.74",
+       "port": 14384,
+       "method": "2022-blake3-aes-256-gcm",
+       "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp"
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇸🇬 Сингапур 2 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -8604,7 +8611,7 @@
   }
  },
  {
-  "remarks": "🇺🇸 США 9 · Barry",
+  "remarks": "🇸🇬 Сингапур 3 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -8653,19 +8660,32 @@
   ],
   "outbounds": [
    {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-     "servers": [
+     "vnext": [
       {
-       "address": "54.217.10.48",
+       "address": "66.90.116.135",
        "port": 443,
-       "method": "2022-blake3-chacha20-poly1305",
-       "password": "TNrMvpou++O+oMdpVRYKu0HP0RNXf/5CMhujB1EBNi4="
+       "users": [
+        {
+         "id": "6b9aec02-7ea9-4760-bbfa-738341571e01",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp"
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "www.apple.com",
+      "fingerprint": "random",
+      "publicKey": "lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI",
+      "shortId": "3694f3a8e358a29d",
+      "spiderX": ""
+     }
     },
     "tag": "proxy-01"
    },
@@ -8743,7 +8763,159 @@
   }
  },
  {
-  "remarks": "🇸🇬 Сингапур 2 · F0rc3Run",
+  "remarks": "🇸🇬 Сингапур 4 · F0rc3Run",
+  "log": {
+   "loglevel": "warning"
+  },
+  "dns": {
+   "servers": [
+    "https://1.1.1.1/dns-query",
+    "https://8.8.8.8/dns-query"
+   ],
+   "queryStrategy": "UseIPv4",
+   "tag": "dns-remote"
+  },
+  "inbounds": [
+   {
+    "tag": "socks",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "auth": "noauth",
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   },
+   {
+    "tag": "http",
+    "listen": "127.0.0.1",
+    "port": 10809,
+    "protocol": "http",
+    "settings": {},
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls",
+      "quic"
+     ]
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "protocol": "vless",
+    "settings": {
+     "vnext": [
+      {
+       "address": "66.90.116.78",
+       "port": 443,
+       "users": [
+        {
+         "id": "29fa207c-e157-4aac-b0fb-1eda28031788",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "www.apple.com",
+      "fingerprint": "chrome",
+      "publicKey": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
+      "shortId": "e148f71a25c7f167",
+      "spiderX": ""
+     }
+    },
+    "tag": "proxy-01"
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   },
+   {
+    "tag": "dns-out",
+    "protocol": "dns"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "inboundTag": [
+      "dns-remote"
+     ],
+     "outboundTag": "proxy-01"
+    },
+    {
+     "type": "field",
+     "port": "53",
+     "outboundTag": "dns-out"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "::1/128",
+      "fc00::/7",
+      "fe80::/10"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "domain": [
+      "domain:ru",
+      "domain:xn--p1ai",
+      "domain:su",
+      "geosite:category-ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "ip": [
+      "geoip:ru"
+     ],
+     "outboundTag": "direct"
+    },
+    {
+     "type": "field",
+     "network": "udp",
+     "port": "443",
+     "outboundTag": "block"
+    },
+    {
+     "type": "field",
+     "network": "tcp,udp",
+     "outboundTag": "proxy-01"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "🇸🇬 Сингапур 5 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -8886,7 +9058,7 @@
   }
  },
  {
-  "remarks": "🇸🇬 Сингапур 3 · F0rc3Run",
+  "remarks": "🇸🇬 Сингапур 6 · Barry",
   "log": {
    "loglevel": "warning"
   },
@@ -8939,11 +9111,11 @@
     "settings": {
      "vnext": [
       {
-       "address": "66.90.116.78",
+       "address": "163.128.99.186",
        "port": 443,
        "users": [
         {
-         "id": "29fa207c-e157-4aac-b0fb-1eda28031788",
+         "id": "08e8f802-15b1-4874-8ed5-724a869a359e",
          "encryption": "none",
          "flow": "xtls-rprx-vision"
         }
@@ -8956,9 +9128,9 @@
      "security": "reality",
      "realitySettings": {
       "serverName": "www.apple.com",
-      "fingerprint": "firefox",
-      "publicKey": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
-      "shortId": "e148f71a25c7f167",
+      "fingerprint": "chrome",
+      "publicKey": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+      "shortId": "52cec7b7cc6880ad",
       "spiderX": ""
      }
     },
@@ -9181,728 +9353,7 @@
   }
  },
  {
-  "remarks": "🇺🇸 США 10 · Matin",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "vmess",
-    "settings": {
-     "vnext": [
-      {
-       "address": "188.114.96.3",
-       "port": 443,
-       "users": [
-        {
-         "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-         "security": "auto"
-        }
-       ]
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "ws",
-     "security": "tls",
-     "wsSettings": {
-      "path": "/ws",
-      "host": "vmess.lbw666.dpdns.org"
-     },
-     "tlsSettings": {
-      "serverName": "vmess.lbw666.dpdns.org",
-      "fingerprint": "chrome"
-     }
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
   "remarks": "🇿🇦 ЮАР 1 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "102.37.156.224",
-       "port": 443,
-       "method": "chacha20-ietf-poly1305",
-       "password": "aduB9HGxQHjA2SBMRjkHX6"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇸🇬 Сингапур 4 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "vless",
-    "settings": {
-     "vnext": [
-      {
-       "address": "163.128.99.186",
-       "port": 443,
-       "users": [
-        {
-         "id": "08e8f802-15b1-4874-8ed5-724a869a359e",
-         "encryption": "none",
-         "flow": "xtls-rprx-vision"
-        }
-       ]
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "www.apple.com",
-      "fingerprint": "chrome",
-      "publicKey": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
-      "shortId": "52cec7b7cc6880ad",
-      "spiderX": ""
-     }
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇯🇵 Япония 10 · Barry",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "84.247.155.196",
-       "port": 443,
-       "method": "aes-256-gcm",
-       "password": "3eOFeNssde7PYYMv"
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇸🇬 Сингапур 5 · F0rc3Run",
-  "log": {
-   "loglevel": "warning"
-  },
-  "dns": {
-   "servers": [
-    "https://1.1.1.1/dns-query",
-    "https://8.8.8.8/dns-query"
-   ],
-   "queryStrategy": "UseIPv4",
-   "tag": "dns-remote"
-  },
-  "inbounds": [
-   {
-    "tag": "socks",
-    "listen": "127.0.0.1",
-    "port": 10808,
-    "protocol": "socks",
-    "settings": {
-     "auth": "noauth",
-     "udp": true
-    },
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   },
-   {
-    "tag": "http",
-    "listen": "127.0.0.1",
-    "port": 10809,
-    "protocol": "http",
-    "settings": {},
-    "sniffing": {
-     "enabled": true,
-     "destOverride": [
-      "http",
-      "tls",
-      "quic"
-     ]
-    }
-   }
-  ],
-  "outbounds": [
-   {
-    "protocol": "shadowsocks",
-    "settings": {
-     "servers": [
-      {
-       "address": "129.150.59.74",
-       "port": 14384,
-       "method": "2022-blake3-aes-256-gcm",
-       "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
-      }
-     ]
-    },
-    "streamSettings": {
-     "network": "tcp"
-    },
-    "tag": "proxy-01"
-   },
-   {
-    "tag": "direct",
-    "protocol": "freedom"
-   },
-   {
-    "tag": "block",
-    "protocol": "blackhole"
-   },
-   {
-    "tag": "dns-out",
-    "protocol": "dns"
-   }
-  ],
-  "routing": {
-   "domainStrategy": "AsIs",
-   "rules": [
-    {
-     "type": "field",
-     "inboundTag": [
-      "dns-remote"
-     ],
-     "outboundTag": "proxy-01"
-    },
-    {
-     "type": "field",
-     "port": "53",
-     "outboundTag": "dns-out"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "127.0.0.0/8",
-      "10.0.0.0/8",
-      "172.16.0.0/12",
-      "192.168.0.0/16",
-      "169.254.0.0/16",
-      "::1/128",
-      "fc00::/7",
-      "fe80::/10"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "domain": [
-      "domain:ru",
-      "domain:xn--p1ai",
-      "domain:su",
-      "geosite:category-ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "ip": [
-      "geoip:ru"
-     ],
-     "outboundTag": "direct"
-    },
-    {
-     "type": "field",
-     "network": "udp",
-     "port": "443",
-     "outboundTag": "block"
-    },
-    {
-     "type": "field",
-     "network": "tcp,udp",
-     "outboundTag": "proxy-01"
-    }
-   ]
-  }
- },
- {
-  "remarks": "🇿🇦 ЮАР 2 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -10041,7 +9492,7 @@
   }
  },
  {
-  "remarks": "🇸🇬 Сингапур 6 · F0rc3Run",
+  "remarks": "🇿🇦 ЮАР 2 · F0rc3Run",
   "log": {
    "loglevel": "warning"
   },
@@ -10090,32 +9541,19 @@
   ],
   "outbounds": [
    {
-    "protocol": "vless",
+    "protocol": "shadowsocks",
     "settings": {
-     "vnext": [
+     "servers": [
       {
-       "address": "66.90.116.135",
+       "address": "102.37.156.224",
        "port": 443,
-       "users": [
-        {
-         "id": "6b9aec02-7ea9-4760-bbfa-738341571e01",
-         "encryption": "none",
-         "flow": "xtls-rprx-vision"
-        }
-       ]
+       "method": "chacha20-ietf-poly1305",
+       "password": "aduB9HGxQHjA2SBMRjkHX6"
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp",
-     "security": "reality",
-     "realitySettings": {
-      "serverName": "www.apple.com",
-      "fingerprint": "safari",
-      "publicKey": "lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI",
-      "shortId": "3694f3a8e358a29d",
-      "spiderX": ""
-     }
+     "network": "tcp"
     },
     "tag": "proxy-01"
    },
@@ -10193,7 +9631,7 @@
   }
  },
  {
-  "remarks": "🇨🇦 Канада 3 · F0rc3Run",
+  "remarks": "🇸🇬 Сингапур 7 · Matin",
   "log": {
    "loglevel": "warning"
   },
@@ -10242,19 +9680,32 @@
   ],
   "outbounds": [
    {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-     "servers": [
+     "vnext": [
       {
-       "address": "51.79.64.198",
-       "port": 8119,
-       "method": "aes-256-gcm",
-       "password": "cdBIDV42DCwnfIN"
+       "address": "5.34.177.164",
+       "port": 443,
+       "users": [
+        {
+         "id": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+         "encryption": "none",
+         "flow": "xtls-rprx-vision"
+        }
+       ]
       }
      ]
     },
     "streamSettings": {
-     "network": "tcp"
+     "network": "tcp",
+     "security": "reality",
+     "realitySettings": {
+      "serverName": "gateway.icloud.com",
+      "fingerprint": "chrome",
+      "publicKey": "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA",
+      "shortId": "b2efed6d157e7bb0",
+      "spiderX": ""
+     }
     },
     "tag": "proxy-01"
    },
